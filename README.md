@@ -5,6 +5,10 @@
 
 - <b>Microsoft Azure</b>
   - [Microsoft Azure EntraID](https://github.com/ezeobionu-tech/configure-EntraID)
+- <b>Vulnerability Scanning</b>
+  - [OpenVAS](https://github.com/ezeobionu-tech/Vulnerability-Scanning)
+
+  
   
 
 
