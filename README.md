@@ -8,9 +8,9 @@
 - <b>Vulnerability Scanning</b>
   - [OpenVAS](https://github.com/ezeobionu-tech/Vulnerability-Scanning)
 - <b>Network Scanning and Mapping </b>
-- [Security and Risk Assessment](https://github.com/ezeobionu-tech/Network Analysis and Mapping)
-  - 
-  - 
+  - [Security and Risk Assessment](https://github.com/ezeobionu-tech/Network-Analysis-and-Mapping)
+  
+    
 
   
   
